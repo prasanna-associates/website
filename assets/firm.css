@@ -59,7 +59,7 @@ p,dd{color:var(--body);text-wrap:pretty}
  linear-gradient(0deg,#05192e59 0%,transparent 32%),url(boardroom.webp) center 55%/cover no-repeat,#081c32
 }
 .lead .kicker{color:var(--sky);letter-spacing:.19em}
-.lead h1{font-size:clamp(4.6rem,6.45vw,7.4rem);letter-spacing:-.046em;line-height:.99}
+.lead h1{font-size:clamp(3.1rem,4.6vw,4.85rem);letter-spacing:-.042em;line-height:1.04;max-width:19ch}
 .lead h1 em{display:inline-block;font-weight:400;color:#a8e5f6;letter-spacing:-.045em}
 .lead .copy>p{color:#e0e9f0;max-width:49ch}
 .lead .btn{background:#92e2f4;color:#06263e}
@@ -111,7 +111,7 @@ dialog::backdrop{background:#051a30ba;backdrop-filter:blur(5px)}
  .mast nav{gap:2.6vw}
  .contact-link{padding-inline:18px}
  .lead{min-height:580px;background-position:57% center}
- .lead h1{font-size:clamp(4rem,6.9vw,5rem)}
+ .lead h1{font-size:clamp(2.8rem,5vw,3.8rem)}
  .lead .copy>p{max-width:47ch}
  .area-grid{grid-template-columns:1fr 1fr;row-gap:50px}
  .area:nth-child(odd){border:0;padding:0 40px 0 0}
@@ -133,7 +133,7 @@ dialog::backdrop{background:#051a30ba;backdrop-filter:blur(5px)}
  .expanded .menu-toggle .close{display:block}
  .contact-link{margin-left:auto}
  .lead{padding:150px 0 68px;min-height:540px}
- .lead h1{font-size:7.7vw}
+ .lead h1{font-size:5.6vw}
  .lead .copy>p{max-width:min(43ch,59vw)}
  .lead{background-position:60% 60%}
  .bio>p{font-size:1rem}
@@ -154,7 +154,7 @@ dialog::backdrop{background:#051a30ba;backdrop-filter:blur(5px)}
   background:linear-gradient(90deg,#061a31bb 0%,#061a316b 74%,#0b24392e 100%),
    linear-gradient(180deg,#061a31f5 4%,#061a31dc 34%,#061a3190 64%,#061a3126 100%),
    url(boardroom.webp) 70% bottom/auto 74% no-repeat,#061a31}
- .lead h1{font-size:clamp(2.9rem,10.15vw,4.35rem);line-height:1.04}
+ .lead h1{font-size:clamp(2.35rem,8.2vw,3.4rem);line-height:1.06}
  .lead .copy>p{max-width:42ch;color:#f1f6fc}
  .lead .copy .kicker{margin-bottom:23px}
  .services{padding-top:42px}
@@ -175,7 +175,7 @@ dialog::backdrop{background:#051a30ba;backdrop-filter:blur(5px)}
  .menu-toggle{margin-left:auto}
  .small-contact{display:block}
  .lead{padding-top:138px;min-height:615px;background-size:100% 100%,100% 100%,auto 72%}
- .lead h1{font-size:10.4vw}
+ .lead h1{font-size:clamp(2.2rem,8.4vw,3rem)}
  .direct,.lead .btn{font-size:.9375rem}
  .direct{gap:8px;letter-spacing:0}
  .lead .actions{gap:17px}
